@@ -3,7 +3,7 @@
 Syarat: `python3 scripts/cek_brand.py brand.json` mencetak SIAP. Kalau idenya masih mentah, mulai dari `playbooks/brief.md`; naskah mengikuti brief yang sudah dikonfirmasi. Contoh naskah di folder ini menunjukkan struktur, bukan suara yang harus ditiru.
 
 1. **Pilih pertanyaan.** Ambil dari komentar, DM, rekan kerja, atau pencarian. Pilih yang mewakili banyak orang. Hapus identitas penanya.
-2. **Tulis jawabannya dalam satu kalimat.** Kalau tidak bisa, topiknya masih terlalu lebar.
+2. **Tulis jawabannya dalam satu kalimat.** Kalau tidak bisa, topiknya masih terlalu lebar. Untuk jangkauan, cari satu bukti nyata milik kreator (kejadian, catatan latihan, eksperimen, footage asli yang berizin) dan mengapa pembaca baru akan peduli. Jangan mengubah pengalaman kesehatan menjadi klaim medis; tidak ada bukti, jangan mengarang. Tentukan satu tindakan yang memang pantas dibagikan, disimpan atau diikuti.
 3. **Periksa fakta.** Pakai sumber utama lebih dulu. Beri nomor `[S1]` di naskah dan rincinya di bagian Sumber.
 4. **Adu 5 hook** per `playbooks/uji-naskah.md`. Mekanismenya:
    - Koreksi: "Prompt panjang belum tentu bagus."
@@ -13,7 +13,7 @@ Syarat: `python3 scripts/cek_brand.py brand.json` mencetak SIAP. Kalau idenya ma
    - Demo: langsung tunjukkan hasil atau kesalahannya.
 5. **Susun naskah:** hook, jawaban, alasan dengan satu analogi, langkah, pengecualian, satu tindakan.
 6. **Sesuaikan platform:**
-   - Reels, TikTok, Shorts: 30 sampai 90 detik. Teks layar memuat inti, bukan seluruh ucapan.
+   - Reels, TikTok, Shorts: pilih durasi sekecil yang cukup (uji 15–35 detik sebagai kandidat discovery, lebih panjang jika perlu). Frame pertama langsung menunjukkan masalah/hasil; footage asli, suara kreator bila tersedia, teks inti terbaca tanpa suara. Uji satu hook pada seri setara; jangan otomatis unggah atau auto-share.
    - Carousel, 6 halaman: hook, gambaran inti, rasanya di keseharian, resep, alasan atau batasnya, ajakan. Satu gagasan per halaman.
    - Kemasan kejadian: foto milik sendiri atau berizin, judul 3 atau 4 baris, bagian kejutan ditebalkan. Penjelasan bersumber di slide berikutnya.
    - X, Threads: kalimat pertama harus utuh tanpa membuka utas.

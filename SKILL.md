@@ -19,10 +19,10 @@ Kerangkanya dari deck-mode: router pendek, playbook per tugas, pemeriksaan denga
 
 1. **Tiru mekanismenya, bukan orangnya.** Yang dipinjam: lugas, bahasa sehari-hari, analogi, menjawab pertanyaan publik, konsisten. Yang tidak dipinjam: identitas, kalimat khas, wajah, suara, atau kesan bahwa dr. Tirta mendukung pengguna. Bukti tiap pola ada di `references/pola-dr-tirta.md`.
 2. **Keahlian dulu, gaya belakangan.** Bicara lugas hanya dipercaya kalau pembicaranya memang menguasai topiknya.
-3. **Satu konten, satu masalah penonton, satu tindakan.**
+3. **Satu konten, satu masalah penonton, satu tindakan.** Untuk pertumbuhan, mulai dari pengalaman nyata yang hanya pemilik akun bisa ceritakan. Pilih peran konten (jangkau, simpan, ajak) dan ukur hasilnya, bukan semata suka atau jumlah unggahan.
 4. **Galak ke masalah atau mitos, bukan ke orang.** Penanya tidak dipermalukan.
 5. **Setiap klaim faktual punya sumber.** Yang belum ada sumbernya ditulis `[KONFIRMASI: ...]`. Jangan mengarang angka, pengalaman, atau testimoni.
-6. **Pengguna yang menerbitkan.** Skill ini membuat draf. Jangan mengunggah atau membalas komentar tanpa persetujuan untuk teks itu.
+6. **Pengguna yang menerbitkan.** Skill ini membuat draf. Jangan menjadwalkan, mengunggah, mengundang kolaborator, atau membalas komentar tanpa persetujuan atas konten dan tindakan terkait. Jangan gunakan bot engagement atau spam.
 
 ## Alur
 
@@ -33,7 +33,7 @@ Kerangkanya dari deck-mode: router pendek, playbook per tugas, pemeriksaan denga
 | Ide mentah, cerita bebas, "bikin yang viral" | `playbooks/brief.md` |
 | Ide, hook, naskah, carousel, caption, thread | `playbooks/konten.md` |
 | Balasan komentar, kritik, salah bicara | `playbooks/respons.md` |
-| Evaluasi konten yang sudah tayang | `playbooks/evaluasi.md` |
+| Evaluasi konten, reach turun, pengikut tidak bertambah | `playbooks/evaluasi.md` |
 | Adu hook, uji pembaca buta | `playbooks/uji-naskah.md` |
 | Naskah carousel jadi gambar | `scripts/carousel.py` |
 | Butuh kemampuan lain, cari skill GitHub | `playbooks/cari-skill.md` |
@@ -49,7 +49,7 @@ Sebelum menulis, baca `references/pola-viral.md`. Tentukan satu alasan orang mem
 - **Simpan:** ada resep, angka, atau daftar cek yang dipakai lagi.
 - **Komentar:** pertanyaannya bisa dijawab dengan data diri dalam lima detik.
 
-Kalau tidak ada satu pun, ganti idenya sebelum memoles kalimat. Jangan mengejar viral dengan duka orang, diagnosis, atau klaim yang dibesarkan. Suara, warna, dan kepribadian dari pemilik akun; struktur dari pola viral; teknik menjelaskan dari pola dr. Tirta; keputusan akhir dari data akun sendiri.
+Kalau tidak ada satu pun, ganti idenya sebelum memoles kalimat. Jika tujuan jangkauan, buat orang yang belum mengenal akun memahami manfaatnya dari detik atau slide pertama. Jika tujuan follow, beri alasan mengikuti seri berikut, bukan hanya menyukai satu unggahan. Jangan mengejar viral dengan duka orang, diagnosis, atau klaim yang dibesarkan. Suara, warna, dan kepribadian dari pemilik akun; struktur dari pola viral; teknik menjelaskan dari pola dr. Tirta; keputusan akhir dari data akun sendiri.
 
 ## Gaya bicara
 

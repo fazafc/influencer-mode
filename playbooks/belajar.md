@@ -7,7 +7,7 @@ Jalankan saat pengguna berkata "belajar lagi", "cek akun acuan", atau memberi ak
 3. **Hitung.** `python3 scripts/belajar.py referensi`. Bandingkan dengan median akun itu sendiri. Postingan berumur kurang dari 7 hari masih bertambah; yang disematkan mendapat paparan lebih.
 4. **Kunci hipotesis sebelum tayang.** "Kalau [satu variabel] diubah, [satu metrik] naik, karena [mekanisme]." Salin `data/eksperimen.csv` ke folder brand, isi `metrik` sekarang. Metrik tidak boleh diganti setelah hasilnya terlihat.
 5. **Tayangkan bergantian.** Satu variabel berbeda, topik dan jam setara. Pengguna yang menerbitkan.
-6. **Ukur di hari ke-7** dari Insights, lalu `python3 scripts/belajar.py eksperimen <folder brand>/eksperimen.csv`.
+6. **Ukur di 48 jam (sinyal awal) dan hari ke-7 (evaluasi)** dari Insights dengan umur observasi sebanding. Pakai snapshot terpisah; jangan campur data keduanya. Lalu di hari ke-7 `python3 scripts/belajar.py eksperimen <folder brand>/eksperimen.csv`.
 7. **Jelaskan angkanya.** Sebelum percaya UNGGUL, singkirkan: iklan, kolaborasi, disematkan, dibagikan akun besar, isu yang sedang ramai, jam tayang, dan topik yang memang lebih populer.
 8. **Pertahankan atau kembalikan.** UNGGUL dan tidak ada penjelasan lain: simpan di `pelajaran` pada `brand.json` dengan tanggal dan jumlah data. Selain itu, kembali ke versi lama. Jangan menumpuk perubahan yang belum teruji.
 9. **Kalau mentok.** Dua ide dengan asumsi sama gagal: tulis asumsinya dan uji asumsi itu, bukan membuat versi ketiga. Coba kategori lain: format, topik, atau penonton.
