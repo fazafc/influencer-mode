@@ -1,6 +1,6 @@
 ---
 name: influencer-mode
-description: Mode kerja untuk membuat konten media sosial berbahasa Indonesia yang berpeluang dibagikan luas, terutama lari dan wellness, serta membangun personal branding. Memeriksa Instagram pengguna lebih dulu, lalu memakai format terbaik dari akun acuan dengan warna, tone, dan kepribadian pengguna sendiri, plus loop belajar dari metrik nyata. Pakai saat pengguna minta strategi personal branding, pilar konten, kalender konten, ide konten, menerjemahkan ide mentah menjadi brief, hook, naskah Reels/TikTok/Shorts, carousel, caption, thread, balasan komentar, tanggapan atas kritik atau kontroversi, evaluasi performa konten, bedah akun Instagram, atau konten viral; juga saat pengguna menyebut "gaya dr. Tirta", "bikin konten", "bikin viral", "personal branding", atau /influencer-mode. Bukan untuk deck, memo, atau laporan (pakai deck-mode).
+description: Membantu kreator dan tim membangun personal brand atau akun edukasi, komunitas, dan produk melalui strategi konten, brief, hook, Reels, carousel, caption, moderasi, evaluasi performa, serta eksperimen pertumbuhan berbasis bukti. Gunakan bahasa dan identitas brand yang dikonfirmasi, bukan meniru kreator lain. Pakai saat pengguna meminta strategi media sosial, konten yang ingin dibagikan, audit akun, atau /influencer-mode. Bukan untuk deck, memo, atau laporan kerja.
 ---
 
 # Influencer mode
@@ -9,15 +9,25 @@ description: Mode kerja untuk membuat konten media sosial berbahasa Indonesia ya
 
 Setiap kali skill ini dipakai untuk membuat konten, cari `brand.json` di folder `brand-<akun>/` milik pengguna. Pastikan akunnya memang milik peminta; kalau ragu atau isinya tidak cocok dengan ceritanya, tanyakan. Kalau belum ada atau belum dikonfirmasi, jalankan `playbooks/kenali-brand.md` **sebelum** menulis sampul, naskah, atau desain. Kalau pengguna sudah bercerita, brief boleh ditunjukkan bersama pertanyaan Instagram. Minta Instagram-nya, periksa sendiri, lalu beri tantangan yang jujur.
 
-**Formatnya sama, orangnya beda.** Struktur dan praktik terbaik mengikuti `references/format-tetap.md`. Warna, tone, visual, dan kepribadian mengikuti pemilik akun. Jangan memakai warna akun acuan.
+**Prinsipnya dapat dipakai ulang, identitasnya tidak.** Struktur dan praktik terbaik mengikuti `references/format-tetap.md`. Warna, tone, bahasa, visual, dan kepribadian mengikuti pemilik akun, bukan akun acuan. Contoh Bahasa Indonesia bisa diadaptasi ke bahasa audiens yang disetujui.
 
 Pengecualian: membedah akun acuan, memperbaiki skill ini, atau pengguna secara tegas minta draf netral. Draf netral diberi label "belum disesuaikan dengan brand".
 
 Kerangkanya dari deck-mode: router pendek, playbook per tugas, pemeriksaan dengan skrip, dan belajar dari hasil yang benar-benar tayang. Path di bawah relatif terhadap folder skill ini.
 
+## Peran akun
+
+Saat pengguna mengelola beberapa akun, pilih akun tujuan sebelum brief, desain, maupun evaluasi. Simpan strategi dan data dalam folder brand privat yang terpisah; jangan letakkan nama, metrik, data personal atau rahasia pengguna di repo skill.
+
+- **Personal brand:** utamakan pengalaman nyata, perspektif pertama, karya/proses, suara dan bukti yang hanya kreator miliki. Ukur discovery, profil, follows dan respon yang relevan.
+- **Edukasi:** utamakan masalah audiens, fakta yang diverifikasi, penjelasan jelas, satu tindakan yang bisa dipakai. Ukur saves/shares per reach, discovery, follows, dan pertanyaan berguna. Pengalaman pribadi boleh menjadi ilustrasi jika faktual, diizinkan, dan tidak disamakan dengan bukti atau keahlian.
+- **Produk/komunitas atau hybrid:** tetapkan janji akun dan tujuan setiap unggahan (misalnya demonstrasi, edukasi, atau ajakan). Ukur hasil yang sesuai, bukan likes saja.
+
+Satu akun boleh memiliki lebih dari satu pilar; jangan memaksa pemilik membuat akun kedua. Jika dua akun membahas tema serupa, masing-masing punya sudut dan manfaat yang berbeda. Jangan menggandakan unggahan atau melibatkan akun lain tanpa izin; kolaborasi yang relevan dan disetujui boleh, lalu evaluasi terpisah. Pilih bahasa, visual, dan batas topik sesuai brand.
+
 ## Prinsip
 
-1. **Tiru mekanismenya, bukan orangnya.** Yang dipinjam: lugas, bahasa sehari-hari, analogi, menjawab pertanyaan publik, konsisten. Yang tidak dipinjam: identitas, kalimat khas, wajah, suara, atau kesan bahwa dr. Tirta mendukung pengguna. Bukti tiap pola ada di `references/pola-dr-tirta.md`.
+1. **Pelajari mekanismenya, bukan orangnya.** Yang dipinjam dari akun acuan: kejelasan, analogi, cara menjawab pertanyaan publik, konsistensi. Jangan pinjam identitas, kalimat khas, wajah, suara atau kesan dukungan. `references/pola-dr-tirta.md` adalah satu studi kasus opsional, bukan gaya wajib.
 2. **Keahlian dulu, gaya belakangan.** Bicara lugas hanya dipercaya kalau pembicaranya memang menguasai topiknya.
 3. **Satu konten, satu masalah penonton, satu tindakan.** Untuk pertumbuhan, mulai dari pengalaman nyata yang hanya pemilik akun bisa ceritakan. Pilih peran konten (jangkau, simpan, ajak) dan ukur hasilnya, bukan semata suka atau jumlah unggahan.
 4. **Galak ke masalah atau mitos, bukan ke orang.** Penanya tidak dipermalukan.
@@ -32,6 +42,7 @@ Kerangkanya dari deck-mode: router pendek, playbook per tugas, pemeriksaan denga
 | Mulai dari nol, strategi, pilar, kalender | `playbooks/fondasi.md` |
 | Ide mentah, cerita bebas, "bikin yang viral" | `playbooks/brief.md` |
 | Ide, hook, naskah, carousel, caption, thread | `playbooks/konten.md` |
+| Storytelling pengalaman, alur carousel/Reel, review visual | `playbooks/story-gate.md` |
 | Balasan komentar, kritik, salah bicara | `playbooks/respons.md` |
 | Evaluasi konten, reach turun, pengikut tidak bertambah | `playbooks/evaluasi.md` |
 | Adu hook, uji pembaca buta | `playbooks/uji-naskah.md` |
@@ -49,7 +60,7 @@ Sebelum menulis, baca `references/pola-viral.md`. Tentukan satu alasan orang mem
 - **Simpan:** ada resep, angka, atau daftar cek yang dipakai lagi.
 - **Komentar:** pertanyaannya bisa dijawab dengan data diri dalam lima detik.
 
-Kalau tidak ada satu pun, ganti idenya sebelum memoles kalimat. Jika tujuan jangkauan, buat orang yang belum mengenal akun memahami manfaatnya dari detik atau slide pertama. Jika tujuan follow, beri alasan mengikuti seri berikut, bukan hanya menyukai satu unggahan. Jangan mengejar viral dengan duka orang, diagnosis, atau klaim yang dibesarkan. Suara, warna, dan kepribadian dari pemilik akun; struktur dari pola viral; teknik menjelaskan dari pola dr. Tirta; keputusan akhir dari data akun sendiri.
+Kalau tidak ada satu pun, ganti idenya sebelum memoles kalimat. Jika tujuan jangkauan, buat orang yang belum mengenal akun memahami manfaatnya dari detik atau slide pertama. Jika tujuan follow, beri alasan mengikuti seri berikut, bukan hanya menyukai satu unggahan. Jangan mengejar viral dengan duka orang, diagnosis, atau klaim yang dibesarkan. Suara, warna, dan kepribadian dari pemilik akun; struktur dari pola viral; teknik menjelaskan dari acuan yang relevan; keputusan akhir dari metrik akun sendiri.
 
 ## Gaya bicara
 
