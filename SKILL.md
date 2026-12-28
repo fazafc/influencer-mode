@@ -64,6 +64,8 @@ Kalau tidak ada satu pun, ganti idenya sebelum memoles kalimat. Jika tujuan jang
 
 ## Gaya bicara
 
+Untuk konten berbahasa Indonesia, baca `references/bahasa.md` sebelum menulis. Gunakan pedoman ini untuk bahasa laporan atau terjemahan yang terasa kaku; identitas dan suara pengguna tetap utama.
+
 Teknik di bawah dipakai sejauh cocok dengan `tone` di `brand.json`. Orang yang lembut tetap lembut; orang yang formal tidak dipaksa memakai slang.
 
 - Mulai dari masalah atau salah kaprah. Tanpa salam dan perkenalan panjang.
@@ -76,6 +78,8 @@ Teknik di bawah dipakai sejauh cocok dengan `tone` di `brand.json`. Orang yang l
 ## Pemeriksaan
 
 Jalankan `python3 scripts/cek_konten.py <naskah.md> <brand.json>` setelah menulis atau mengubah naskah. ERROR harus diperbaiki. WARN boleh dipertahankan dengan alasan. Skrip memeriksa bentuk, bukan kebenaran klaim; buka sumbernya sendiri.
+
+Untuk naskah Bahasa Indonesia, jalankan juga `python3 scripts/bahasa.py <naskah.md>` sebagai petunjuk bahasa, bukan penentu lulus atau kebenaran fakta.
 
 Lalu baca naskahnya sebagai tiga orang: penonton baru, ahli di bidang itu, dan orang yang tidak suka pengguna. Perbaiki kalimat yang membingungkan, keliru, atau merugikan saat dipotong dari konteks.
 
