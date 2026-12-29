@@ -30,16 +30,19 @@ print("OK   " if ok else "GAGAL", "klaim bersumber diterima")
 for f in sorted((R / "contoh").glob("*.md")):
     ok = not [p for l, p in cek(f.read_text(encoding="utf-8")) if l == "ERROR"]; gagal += not ok
     print("OK   " if ok else "GAGAL", f.name)
-from belajar import eksperimen, referensi, baca
+from belajar import eksperimen, referensi, baca, label, tebakan
 def b(versi, nilai): return [dict(jangkauan="1000", variabel="hook", versi=versi, metrik="bagikan", bagikan=str(x)) for x in nilai]
 def h(a, c): return "\n".join(eksperimen(b("angka", a) + b("istilah", c)))
+
+# Synthetic observations: hidden likes must remain missing, not zero.
+syn = [dict(akun="contoh", suka=str(i), komentar="1", dicek="2027-01-09", terbit="2027-01-01", disematkan="tidak", hook="Contoh", cta="tidak", mekanisme="contoh", format="carousel") for i in range(11)] + [dict(akun="contoh", suka="", komentar="1")]
 from suara import banding, ukur
 aturan = {"aturan": [{"pola": r"\bsaya\b", "ganti": "Pakai aku."}]}
 uji = {"unggul jelas diterima": "UNGGUL: angka" in h([20, 21, 22, 23, 24], [10, 11, 12, 13, 14]),
        "beda tipis ditolak": "TIDAK TERBUKTI" in h([10, 20, 11, 19, 15], [9, 21, 12, 18, 14]),
        "4 data tetap DUGAAN": "DUGAAN" in h([20, 21, 22, 23, 24], [10, 11, 12, 13]),
        "satu versi tanpa pemenang": "BELUM ADA PEMBANDING" in "\n".join(eksperimen(b("angka", [1, 2]))),
-       "suka tersembunyi tidak dihitung": "12 postingan, 11 punya metrik" in "\n".join(referensi(baca("observasi.csv"))),
+       "suka tersembunyi tidak dihitung": "12 postingan, 11 punya metrik" in "\n".join(referensi(syn)),
        "aturan brand menolak": any("Pakai aku" in p for l, p in cek(tambah("Menurut saya begitu."), aturan)),
        "aturan brand tidak salah tangkap": not any("aturan brand" in p for l, p in cek(tambah("Menurut aku begitu."), aturan)),
        "suara asing terdeteksi": bool(banding(ukur("Aku lari pagi ini."), ukur("Gue lari pagi ini."))),
@@ -87,6 +90,24 @@ uji = {"brief lengkap siap": brief(BR) == [],
        "penonton umum ditolak": any("terlalu umum" in x for x in bt("karyawan 30-an yang menunda tes", "semua orang")),
        "bidang kosong ditolak": "bukti belum diisi" in bt("bukti: hasil tes", "bukti:"),
        "brief belum dikonfirmasi ditolak": bool(bt("dikonfirmasi: ya", "dikonfirmasi: belum"))}
+for nama, ok in uji.items():
+    gagal += not ok; print("OK   " if ok else "GAGAL", nama)
+
+from bahasa import periksa
+kaku = "Dalam studi observasional, kelompok yang mengalami penurunan durasi dikaitkan dengan peningkatan penggunaan layar. Studi ini bukan bukti sebab-akibat. Survei lain menunjukkan peningkatan rata-rata. Ini bukan penyebab."
+enak = "Hari ini aku jalan ke taman. Awalnya mau duduk saja, tapi cuaca enak, jadi lanjut satu putaran."
+from belajar import label, tebakan
+def tb(benar, salah, kapan="2027-01-01"): return [dict(kode=str(i), ditebak=kapan, terbit="2027-01-02", tebakan="atas", hasil="atas" if i < benar else "bawah") for i in range(benar + salah)]
+p = "\n".join(periksa(kaku))
+uji = {"bahasa laporan tertangkap": "seperti laporan" in p, "batas berulang diperiksa": "gabungkan bila maknanya sama" in p,
+       "caption alami lolos": periksa(enak) == [], "sumber tidak dinilai": periksa("## Caption\n" + enak + "\n## Sumber\n" + kaku) == [],
+       "terjemahan tertangkap": "kata kerjanya" in "\n".join(periksa("Kamu harus melakukan perubahan.")),
+       "selisih acak bukan pola": label([1, 5, 3, 7, 9], [2, 4, 6, 8, 10], 1) == "BELUM TERBUKTI",
+       "selisih jelas jadi pola": label([20, 21, 22, 23, 24, 25], [1, 2, 3, 4, 5, 6], 1) == "POLA",
+       "koreksi banyak uji": label([20, 21, 22, 23, 24], [1, 2, 3, 4, 5], 40) == "BELUM TERBUKTI",
+       "empat data bukan pola": label([20, 21, 22, 23], [1, 2, 3, 4, 5], 1) == "DUGAAN",
+       "tebakan jitu diagnostik": "LEBIH BAIK" in tebakan(tb(9, 1))[-1], "tebakan biasa tidak terbukti": "BELUM TERBUKTI" in tebakan(tb(6, 4))[-1],
+       "tebakan sesudah tayang ditolak": "Tidak dihitung" in tebakan(tb(1, 0, "2027-01-09"))[0], "tebakan hari yang sama ditolak": "Tidak dihitung" in tebakan(tb(1, 0, "2027-01-02"))[0]}
 for nama, ok in uji.items():
     gagal += not ok; print("OK   " if ok else "GAGAL", nama)
 sys.exit(bool(gagal))
