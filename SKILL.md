@@ -81,6 +81,8 @@ Jalankan `python3 scripts/cek_konten.py <naskah.md> <brand.json>` setelah menuli
 
 Untuk naskah Bahasa Indonesia, jalankan juga `python3 scripts/bahasa.py <naskah.md>` sebagai petunjuk bahasa, bukan penentu lulus atau kebenaran fakta.
 
+Untuk **setiap visual** (termasuk satu foto, bukan hanya carousel), jalankan gerbang teks terlihat di `playbooks/story-gate.md` sebelum desain dan setelah render. Jika foto asli sudah menyampaikan cerita, biarkan tanpa overlay. Setiap label harus menambah makna, bukan sekadar terlihat seperti desain. Pisahkan catatan produksi dari aset publik; pertahankan konteks yang diperlukan agar visual tidak menyesatkan.
+
 Lalu baca naskahnya sebagai tiga orang: penonton baru, ahli di bidang itu, dan orang yang tidak suka pengguna. Perbaiki kalimat yang membingungkan, keliru, atau merugikan saat dipotong dari konteks.
 
 Kalau pengguna karyawan, pejabat, atau tenaga profesional berizin: tandai informasi internal, pernyataan atas nama lembaga, dan kewajiban kode etik. Jangan menebak kebijakan kantornya.
