@@ -16,6 +16,16 @@ Sebelum membuka alat gambar, tulis satu kalimat untuk setiap slide/beat beserta 
 4. Ending membayar janji pembuka dan memberi satu tindakan (share, save, atau follow yang memang ada alasannya).
 Gunakan 4–5 slide jika cukup; jangan memaksa jumlah. Jika penuh, pecah/kurangi, jangan mengecilkan huruf. Untuk caption cek apakah satu paragraf dapat berdiri sendiri tanpa mengulang semua slide; jangan memperpanjang hanya untuk terlihat ilmiah.
 
+### Album jejak nyata (personal brand; opsional)
+
+Jika tujuan unggahan adalah mengenang pengalaman, bukan mengajar, pilih album visual alih-alih memaksa format artikel edukasi. Jadikan foto, tangkapan layar, tiket, atau dokumen asli yang diizinkan sebagai bukti cerita. Pilih sedikit artefak berbeda yang menunjukkan perubahan waktu, tempat, pencapaian, atau hubungan; satu foto utama atau maksimal dua yang saling melengkapi lebih baik daripada banyak foto kecil. Crop hanya untuk fokus dan keterbacaan, jangan mengubah bukti atau menulis ulang angka yang sudah terbaca. Jika artefak memuat data orang lain, cek izin, sisihkan atau tutup bagian yang tidak diperlukan.
+
+Uji lima kemungkinan pembuka sebagai **visual** (misalnya momen manusia, artefak lama, perbandingan waktu, detail khas, atau hasil yang terdokumentasi); pilih lewat uji pembaca yang tersedia. Buat urutan sederhana: momen pembuka, bukti, momen penutup. Tidak wajib menambahkan cover berjudul, CTA di gambar, atau kesimpulan seperti laporan jika niatnya memang kenangan. Tindakan penonton (menikmati, mengenali, atau berbagi ingatan) cukup alami dan tidak perlu dipaksakan.
+
+Ambil prinsip komposisi, bukan identitas desain acuan: dasar tenang, margin konsisten, bingkai foto sederhana jika membantu, rasio visual yang tidak memotong subjek, ruang kosong yang cukup, dan teks tangan opsional jika merupakan suara pengguna. Pertahankan keaslian warna/foto. Jangan tiru susunan, font khas, cerita, atau artefak orang lain. Catatan yang menjelaskan makna pribadi boleh di caption; angka, tanggal, dan konteks tidak boleh direka.
+
+Uji manual: jika foto asli sendiri cukup, tanpa judul = PASS; jika satu screenshot sudah menunjukkan hasil, label yang mengulang skor = FAIL; jika sumber lama tidak dapat dibaca pada ponsel, crop lebih dekat atau ganti aset = FAIL sampai diperbaiki. Album personal tetap mengikuti izin materi pribadi, atribusi, persetujuan konten/tindakan dan gerbang teks terlihat. Jangan pakai pola album untuk menghilangkan batas bukti atau sumber dalam edukasi.
+
 ## 3. Critic sebelum piksel dan setelah render
 - Sebelum desain: baca dengan kacamata penonton baru, skeptis yang wajar, dan pemilik akun. Jawab: apa pesan 1 kalimat? bukti mana mendukung? apa yang berubah antara awal dan akhir? apa yang dilakukan? Jika bingung, revisi storyline dulu. Uji hook sesuai uji-naskah.md; simulasi AI tidak sama dengan manusia independen.
 - Setelah render: lihat **semua** slide pada ukuran ponsel; Reel lihat frame pertama, teks layar, cut dan audio/caption jika ada. Pastikan judul, visual, kontras, ketepatan angka/sumber, tubuh/anggota badan ilustrasi, atribusi/izin, serta safe margin. Cocokkan caption dengan gambar dan data. Pemeriksa struktur bukan verifikasi bidang/fakta.
