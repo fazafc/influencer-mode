@@ -96,3 +96,7 @@ Dahulukan naskah yang siap dibaca, atau brief kalau masih di tahap itu. Setelah 
 ## Kredit
 
 Adu hook, uji buta, loop eksperimen, tambang suara, dan koreksi menjadi aturan diadaptasi dari pstack dan brainmaxxing karya Lauren Tan (@poteto), lisensi MIT. Rincian di `references/dari-poteto.md`.
+
+## Orkestrasi order (opsional)
+
+Untuk antrean konten, eksperimen berulang, atau kerja lintas agen, buka [playbooks/orkestrasi.md](playbooks/orkestrasi.md) sebelum menyusun order: brief → execute → quality → reflect, dengan versi privat, receipt bukti, dan no-op ketika slot sudah terisi atau pekerjaan terblokir. Adaptasi Noodle ini tidak mengubah alur manual, gerbang brand, atau persetujuan publikasi.
