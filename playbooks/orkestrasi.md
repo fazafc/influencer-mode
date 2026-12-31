@@ -45,3 +45,17 @@ Uji meja sebelum menggunakan:
 - Slot sama sudah terisi, tidak ada perubahan maupun metrik matang: no-op; laporkan tanpa menambah konten atau mensimulasikan hasil.
 
 Prinsip adaptasi, bukan menyalin runtime Noodle. Sumber: [INSTALL.md](https://github.com/poteto/noodle/blob/main/INSTALL.md), [skill-authoring.md](https://github.com/poteto/noodle/blob/main/.agents/skills/noodle/references/skill-authoring.md), [schedule skill](https://github.com/poteto/noodle/blob/main/.agents/skills/schedule/SKILL.md). Lauren Tan, MIT.
+
+
+## Eksperimen kreatif terkendali (harness v2)
+
+Kunci satu hipotesis, versi awal, tujuan akun, metrik utama, ambang bermakna, jendela observasi, waktu/biaya dan cek wajib sebelum kandidat. Misalnya, perubahan hook untuk simpan per 1.000 reach; umur observasi dan distribusi berbeda berarti tidak menyimpulkan sebab. Jangan mengganti metrik setelah melihat hasil. Bandingkan variasi setara; variabel lain yang tidak diuji tetap konsisten. Uji pembaca AI bukan engagement atau opini pengguna nyata.
+
+- Reproduksi masalah visual dari render aktual, perbaiki satu variabel, cek kembali gejala lama dan seluruh kandidat. Untuk foto personal/race, verifikasi subjek dan event dari bukti, bukan tebakan identitas. Bandingkan 6–12 kandidat relevan bila tersedia atau jumlah yang benar-benar ada; singkirkan burst duplikat, pilih 2–3 calon hero, cek aksi, ketajaman, komposisi dan ruang stiker. Hindari foto berulang tanpa alasan, jangan menutupi wajah/bib, mengubah stiker, wajah, kredit atau konteks. Foto tahunan tidak membuktikan PR tertentu; jika foto asli belum ada, tahan slide terkait.
+- Jika istilah brand atau peran akun ambigu, selesaikan definisinya di folder brand privat. Catat keputusan penting, bukan menambah aturan untuk tiap selera sesaat.
+- Receipt privat: akun/versi, rubrik, kondisi/umur data, hasil sebelum/sesudah, durasi, bukti, cek regresi, keputusan. KEEP hanya kandidat internal; tidak ada re-post otomatis, tindakan publik, atau perubahan hak persetujuan. Jika data belum matang, jangan klaim hasil audiens; jika tidak ada perubahan atau bukti baru, no-op.
+
+Uji meja: rubrik berubah → incomparable; sumber tidak cocok atau foto menyesatkan → reject; caption baru belum disetujui → hanya privat; likes berbeda dengan reach yang tidak setara → tidak menyatakan efek; draf lebih bagus menurut AI → bukan bukti traction sebelum tayang.
+
+
+Conceptual sources: [Karpathy – autoresearch](https://github.com/karpathy/autoresearch/blob/master/program.md), [Pocock – TDD](https://github.com/mattpocock/skills/blob/main/skills/engineering/tdd/SKILL.md), [diagnosing-bugs](https://github.com/mattpocock/skills/blob/main/skills/engineering/diagnosing-bugs/SKILL.md), and [skill catalog](https://github.com/mattpocock/skills). No upstream executable or runtime installation. Desk examples are hypothetical, not executed tests.
